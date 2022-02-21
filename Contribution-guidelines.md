@@ -10,4 +10,4 @@ Then fork the repository. Clone it, create a branch, fix the issue, write test c
 `npm run build`
 <br>
 
-Before commit run `npm run format`
+Before committing your code run `npm run format`
